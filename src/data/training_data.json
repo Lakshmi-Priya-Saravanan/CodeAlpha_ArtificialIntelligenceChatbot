@@ -1,0 +1,29 @@
+{
+  "hello": [
+    "Hello 👋 How can I help you today?",
+    "Hi there! I am IntelliBot 🤖"
+  ],
+
+  "java": [
+    "Java is an object-oriented programming language used for building applications.",
+    "Java supports OOP concepts like inheritance, polymorphism and encapsulation."
+  ],
+
+  "ai": [
+    "Artificial Intelligence allows machines to simulate human intelligence.",
+    "AI systems learn patterns and make decisions."
+  ],
+
+  "internship": [
+    "Internships help students gain practical industry experience.",
+    "Projects and consistency improve your developer profile."
+  ],
+
+  "github": [
+    "GitHub is a platform to store and manage your coding projects."
+  ],
+
+  "bye": [
+    "Goodbye 👋 Have a great day!"
+  ]
+}
